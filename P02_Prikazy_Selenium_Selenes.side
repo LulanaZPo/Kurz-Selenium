@@ -1,0 +1,132 @@
+{
+  "id": "786af702-245a-4804-90db-3b47e62dd169",
+  "version": "2.0",
+  "name": "P02_Prikazy_Selenium_Selenes",
+  "url": "https://google.sk",
+  "tests": [{
+    "id": "0af304e3-f1af-49d8-b2e3-9bf534df61a5",
+    "name": "TC_001_Otvorenie web_stranok",
+    "commands": [{
+      "id": "0b8c48b3-3425-4a15-86f7-02ac76240f54",
+      "comment": "",
+      "command": "open",
+      "target": "https://google.sk/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "9dd4a639-410c-4dd5-9338-dbda4a9b204b",
+      "comment": "",
+      "command": "open",
+      "target": "https://www.facebook.com/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "aeaa78c7-bec8-4008-ac82-ee63e8f7395a",
+      "comment": "",
+      "command": "open",
+      "target": "https://www.alza.sk/",
+      "targets": [],
+      "value": ""
+    }]
+  }, {
+    "id": "35c81ab1-d4e7-4445-87db-d453d2c1a35e",
+    "name": "TC_002_Cakanie_Element_Wait",
+    "commands": [{
+      "id": "7e7d25bd-35fc-4864-afc2-319105a7074a",
+      "comment": "",
+      "command": "open",
+      "target": "https://www.facebook.com/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "2b35c52e-19f8-445b-9526-8361d715f96b",
+      "comment": "",
+      "command": "open",
+      "target": "https://www.slovensko.sk/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "3cb7ff5d-b81b-4e57-b32d-fc97c032a5b4",
+      "comment": "",
+      "command": "waitForElementVisible",
+      "target": "css=#logo > img",
+      "targets": [
+        ["css=#logo > img", "css:finder"],
+        ["xpath=//img[@alt='Ústredný portál verejných služieb ľuďom']", "xpath:img"],
+        ["xpath=//a[@id='logo']/img", "xpath:idRelative"],
+        ["xpath=//a/img", "xpath:position"]
+      ],
+      "value": "2000"
+    }, {
+      "id": "860389a1-18a8-4f9a-864a-bd540a4283ee",
+      "comment": "",
+      "command": "echo",
+      "target": "test zatial uspesny",
+      "targets": [],
+      "value": ""
+    }]
+  }, {
+    "id": "4a0afeb9-086f-4b75-a231-b417e6cc30e5",
+    "name": "TC_003_Cakanie_Element_Wait_visible",
+    "commands": [{
+      "id": "cc104778-eed2-49b8-b873-57dcb6c57f42",
+      "comment": "",
+      "command": "//Moja poznamka začiatok testu",
+      "target": "",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "22aded5e-7746-4b4c-b070-53c3c254e53d",
+      "comment": "",
+      "command": "open",
+      "target": "https://www.google.com/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "72f4fdc3-5920-4c6c-8e0a-990073847e10",
+      "comment": "",
+      "command": "//waitForElementVisible",
+      "target": "css=#logo > img",
+      "targets": [],
+      "value": "2000"
+    }, {
+      "id": "16c74af8-96ea-4707-8c54-c743121d503a",
+      "comment": "",
+      "command": "open",
+      "target": "https://www.alza.sk/",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "72e880fe-c0b7-415d-b2e5-e5d5430f52ba",
+      "comment": "",
+      "command": "//waitForElementVisible",
+      "target": "css=#logo > img",
+      "targets": [],
+      "value": "2000"
+    }, {
+      "id": "2c027b0e-ce79-47c0-880e-641e43d57b4f",
+      "comment": "",
+      "command": "echo",
+      "target": "test zatial uspesny",
+      "targets": [],
+      "value": ""
+    }, {
+      "id": "3bb35d01-33d4-4b67-99d2-a10a80670155",
+      "comment": "",
+      "command": "//Moja poznamka koniec testu",
+      "target": "",
+      "targets": [],
+      "value": ""
+    }]
+  }],
+  "suites": [{
+    "id": "fb93970a-9f5c-4b5b-8323-8258676f1f3a",
+    "name": "Default Suite",
+    "persistSession": false,
+    "parallel": false,
+    "timeout": 300,
+    "tests": ["0af304e3-f1af-49d8-b2e3-9bf534df61a5"]
+  }],
+  "urls": ["https://google.sk/"],
+  "plugins": []
+}
